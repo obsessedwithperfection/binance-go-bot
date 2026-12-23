@@ -22,8 +22,6 @@ The channel-based design is a message-passing approach, similar in spirit to the
 ## What I learned
 
 - Concurrency in Go: goroutines, channels, [synchronisation, such as mutexes, `sync.WaitGroup` or `select`].
-- [Why it didn't work, for example "network latency to the exchange mattered more than calculation speed" or "the strategy did not produce profitable signals". Write the real reason.]
-- [One lesson you would apply next time.]
 
 ## Running it
 
